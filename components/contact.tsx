@@ -61,7 +61,8 @@ export function Contact() {
                 </div>
                 <h3 className="text-2xl font-bold text-[#00ff88] mb-4">Thank You!</h3>
                 <p className="text-[#f0f0f0]">
-                  Your message has been sent successfully. We&apos;ll get back to you shortly.
+                  This demo form does not send messages yet, so nothing was delivered.
+                  Please contact us directly using the phone number or email address on this page.
                 </p>
               </div>
             ) : (
